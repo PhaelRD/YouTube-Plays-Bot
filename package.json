@@ -1,0 +1,22 @@
+{
+  "name": "youtube-bot-controller",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Raphael Rodrigues Dias",
+  "license": "ISC",
+  "description": "Bot controlador de jogos via YouTube Chat (Node.js)",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "robotjs": "^0.6.0",
+    "socket.io": "^4.8.1",
+    "youtube-chat": "^2.2.0"
+  },
+  "devDependencies": {}
+}
