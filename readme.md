@@ -6,6 +6,12 @@ Este é um bot completo de *Crowdplay* que conecta o chat de uma live do YouTube
 
 > Esta versão corre num terminal (Node.js) e tu acedes ao painel de controlo através do teu navegador (Chrome, Edge, etc.), tornando-a extremamente leve e performática em comparação com versões baseadas em Electron.
 
+
+<img width="1355" height="607" alt="image" src="https://github.com/user-attachments/assets/b8ee3cb0-f0b8-4f13-8231-de1bcadadfbc" />
+<img width="1353" height="599" alt="image" src="https://github.com/user-attachments/assets/62662bef-b3f4-4ded-92c5-0003b2b2111c" />
+<img width="1359" height="610" alt="image" src="https://github.com/user-attachments/assets/516f302a-58ab-4a0a-b0e1-be0a0711093a" />
+
+
 ---
 
 ## ✨ Funcionalidades Principais
